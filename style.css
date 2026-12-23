@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #263b65;
+    margin-bottom: 12px;
+}
+
+.container > p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 70%;
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    font-size: 15px;
+    min-width: 0;
+}
+
+button {
+    padding: 12px 18px;
+    background: #4169e1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2547ad;
+}
+
+.weather-card {
+    background: #eef5ff;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+#weatherIcon {
+    font-size: 60px;
+    margin: 15px;
+}
+
+#temperature {
+    font-size: 40px;
+    color: #4169e1;
+}
+
+#condition {
+    margin: 12px;
+    color: #555;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.detail-box {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 50%;
+}
+
+.detail-box p {
+    color: #666;
+    margin: 8px 0;
+}
+
+.forecast-title {
+    margin-top: 25px;
+    font-size: 21px;
+}
+
+.forecast {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.forecast-day {
+    flex: 1;
+    background: #eef5ff;
+    padding: 12px 5px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.forecast-day .icon {
+    font-size: 25px;
+    margin: 8px 0;
+}
+
+#error {
+    color: red;
+    font-size: 14px;
+}
+
+@media (max-width: 400px) {
+    .container {
+        padding: 18px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    input, button {
+        width: 100%;
+    }
+
+    .details {
+        flex-direction: column;
+    }
+
+    .detail-box {
+        width: 100%;
+    }
+}
